@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emily's Graphic Design Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">EmilyDesign</div>
+    <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+    <ul id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Designs That Inspire</h1>
+      <p>Helping brands stand out.</p>
+      <a href="portfolio.html" class="btn-primary">View My Work</a>
+    </div>
+  </section>
+</header>
+
+<main>
+  <section class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hi, I’m Emily — a freelance graphic designer specializing in creating modern, and accessible designs for small businesses and creative professionals. I believe design should be both beautiful and functional, ensuring your message reaches your audience effectively.</p>
+    </div>
+  </section>
+
+  <section class="featured">
+    <div class="container">
+      <h2>Featured Work</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="images/Death_Coffee.png" alt="Poster for Coffee Brand">
+          <h3>Death by Coffee Poster</h3>
+        </div>
+        <div class="card">
+          <img src="images/Space.png" alt="Band Poster">
+          <h3>Space Band Poster</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dynamic-quote">
+    <div class="container">
+      <h2>Quote of the Day</h2>
+      <p id="quote">Loading...</p>
+      <button id="new-quote" class="btn-secondary">Get New Quote</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 EmilyDesign | <a href="mailto:emily.king@edu.sait.ca">Contact Me</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
